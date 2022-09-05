@@ -6,11 +6,11 @@
 
 ## How to submit your idea
 
-Visit [/roadmap/issues](https://github.com/better-feedback/roadmap/issues) and add a new issue.
+Visit [/better-mintbase/issues](https://github.com/better-feedback/better-mintbase/issues) and add a new issue.
 
 To list an issue on your Better board, tag it as `open`, `inProgress` or `live`.
 
-Your issue now appears on [roadmap.betterhq.org](https://roadmap.betterhq.org/) and you can
+Your issue now appears on [mintbase.betterhq.org](https://mintbase.betterhq.org/) and you can
 
 👉 login with your NEAR or Polygon wallet
 
