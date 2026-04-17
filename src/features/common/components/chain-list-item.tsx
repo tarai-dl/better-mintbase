@@ -1,21 +1,19 @@
-import Image from "next/image";
-
-import ChainIcon from "./chain-icon";
-
-export default function ChainListItem(props: {
-  chainName: string;
-  onClick: (chainName: string) => void;
+export default function ChainListItem({
+  name,
+  icon,
+  onClick,
+}: {
+  name: string;
+  icon: JSX.Element;
+  onClick: () => void;
 }) {
   return (
-    <li
-      className="flex flex-row items-center p-2 mt-2 rounded-lg cursor-pointer hover:bg-black hover:bg-opacity-30 text-black dark:text-white"
-      onClick={() => props.onClick(props.chainName)}
+    <div
+      onClick={onClick}
+      className="flex flex-row items-center p-2 mt-2 rounded-lg cursor-pointer hover:bg-gray-100 dark:hover:bg-black dark:hover:bg-opacity-30 text-gray-900 dark:text-white"
     >
-      <ChainIcon
-        chainName={props.chainName}
-        className="dark:fill-current dark:text-white"
-      />
-      <div className="ml-4">{props.chainName.toUpperCase()}</div>
-    </li>
+      <div className="mr-2 dark:fill-current dark:text-white">{icon}</div>
+      {name}
+    </div>
   );
 }
